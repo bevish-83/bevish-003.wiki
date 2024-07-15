@@ -10,7 +10,4 @@ Step:1
      *Then upload the xss payload file in this page.
      *Then click to attack button.
 
-     ![](Screenshot from 2024-07-15 14-52-03.png)
-      
-
-     Screenshot from 2024-07-15 14-52-35.png
+    ![1](Screenshot from 2024-07-15 14-52-35.png) 
